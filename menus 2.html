@@ -1,0 +1,88 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <STYLE type="text/css">
+      
+            ul{margin: 0px; padding: 0;}
+          
+
+            ul li{background-color: gold; width: 150px; height: 50px; float: left; list-style: none; line-height: 50px; text-align: center; border-right: 2px solid purple;  position: relative;}
+
+            ul li a{text-decoration: none; display: block;}
+
+            ul li a:hover{background-color:black; color: white;
+            transform: scale(1.1);
+            transition: 2s;
+            }
+
+            ul li ul{visibility: hidden;}
+
+            ul li:hover ul{visibility: visible;}
+
+           #big{background-color: gold; color:black;}
+
+            .it{background-color: purple; color: white;}
+            .it:hover{ background-color: blue; color: black; transition: 2s;}
+
+
+
+        </STYLE>
+
+        <title></title>
+
+    </head>
+
+
+    <body>
+
+        <ul>
+            <li><a href="">HOME</a></li>
+
+            <li><a href="">ABOUT
+                <!--dropdown start-->
+                <ul>
+
+             <li><a href="">ABOUT</a></li>
+            <li><a href="">CONTACT</a></li>
+            <li><a href="">GALLERY</a></li>
+                </ul>
+                    <!--dropdown ends-->
+
+            </a></li>
+
+            <li><a href="">CONTACT</a></li>
+            <li><a href="">GALLERY
+
+                    <!--dropdown start-->
+                <ul>
+
+             <li><a href="">ABOUT</a></li>
+            <li><a href="">CONTACT</a></li>
+            <li><a href="">GALLERY</a></li>
+                </ul>
+                    <!--dropdown ends-->
+            </a></li>
+        </ul>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <p id="big">
+            To make your document look professionally produced, Word provides header, footer, cover page, and text box designs that complement each other. For example, you can add a matching cover page, header, and sidebar. Click Insert and then choose the elements you want from the different galleries.</p>
+
+            <P id="small">
+Themes and styles also help keep your document coordinated. When you click Design and choose a new Theme, the pictures, charts, and SmartArt graphics change to match your new theme. When you apply styles, your headings change to match the new theme.
+</P>
+  <P class="it">
+Save time in Word with new buttons that show up where you need them. To change the way a picture fits in your document, click it and a button for layout options appears next to it. When you work on a table, click where you want to add a row or a column, and then click the plus sign.
+
+        </p>
+
+
+    </body>
+</html>
